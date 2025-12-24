@@ -1,0 +1,61 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Momo+Trust+Display&display=swap');
+body{
+  font-family: "Momo Trust Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ nav{
+  display: flex; 
+  max-width: 
+  1200px;
+  justify-content: space-between;
+  align-items: center;
+  margin:0  auto;
+  height: 80px;
+ }
+ nav img{
+  height: 90px;
+  width: 120px;
+  padding: 30px 10px;
+ 
+ }
+ nav ul{
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 35px;
+ 
+  font-weight: bolder;
+  font-size: 30px;
+  padding: 10px;
+  margin: auto;
+ }
+ button{
+  width: 100px;
+  height: 40px;
+  color: rgb(0, 0, 0);
+  background:coral;
+  border-radius: 10px;
+  padding: 10px 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: none;
+ }
+.hero{
+  display: flex;
+  align-items: center;
+  height: calc(100vh - 80px);
+
+
+  
+}
+.hero h1{
+  font-weight: 800px;
+  font-size: 60px;
+  line-height:60px;
+}
+.hero button{
+  justify-content: space-between;
+}
